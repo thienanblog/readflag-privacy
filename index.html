@@ -11,38 +11,42 @@
   h2 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
   .updated { opacity: .7; margin: 0 0 1.5rem; }
   li { margin: .5rem 0; }
+  code { font-size: .9em; }
 </style>
 </head>
 <body>
 <main>
 <h1>Privacy policy for ReadFlag</h1>
 <p class="updated">Last updated: 12 December 2026</p>
-
-<p>ReadFlag translates text that you pick on a web page and reads it aloud. It does this on your own device.</p>
-
+<p>ReadFlag translates text that you pick on a web page and reads it aloud. It does this on your own device. There is one exception, which is off until you turn it on yourself: voices from Google Cloud, described below. In no case does the developer of ReadFlag receive your text or any other data.</p>
 <h2>What ReadFlag does with your data</h2>
 <ul>
-<li><strong>Text you pick.</strong> ReadFlag reads text from a page only after you click its icon, use its keyboard shortcut or choose its entry in the right-click menu. Chrome's built-in translator translates it on your device, and voices installed on your device read it aloud. The text is not sent to the developer or to anyone else. It is kept in memory while a result is open and is not saved to disk.</li>
+<li><strong>Text you pick.</strong> ReadFlag reads text from a page only after you click its icon, use its keyboard shortcut or choose its entry in the right-click menu. Chrome's built-in translator translates it on your device, and voices installed on your device read it aloud. Unless you turn on Google Cloud voices, the text is not sent to anyone. It is kept in memory while a result is open and is not saved to disk.</li>
 <li><strong>Your settings.</strong> ReadFlag saves your flags, where results appear and your reading speed in Chrome's extension storage. If you turned on sync in Chrome, Google copies these settings to your other devices through your Google account. They never contain text from web pages. The voices you choose for your flags are saved on your device only and are not synced.</li>
 <li><strong>Diagnostics.</strong> The settings page can show which features your browser supports. The results are stored on your device only. They contain no web addresses and no text from web pages.</li>
 </ul>
-<p>ReadFlag has no analytics, no advertising, no accounts and no history. It makes no network requests of its own.</p>
-
+<p>ReadFlag has no analytics, no advertising, no accounts and no history. Unless you turn on Google Cloud voices, it makes no network requests of its own.</p>
+<h2>Google Cloud voices (optional, off by default)</h2>
+<p>In the advanced part of the settings you can enter an API key of your own for Google Cloud Text-to-Speech. This is what happens then, and only then:</p>
+<ul>
+<li><strong>What is sent.</strong> When you press a speaker button and the voice for that language is a Google Cloud voice you chose, ReadFlag sends the text to be read to Google, sentence by sentence, with the name of the voice and your API key. This can be the translation or the original text of the page. Nothing is sent before you press the button, and nothing else is sent: no web address, no page title and no information about you. Translation and language detection stay on your device.</li>
+<li><strong>Results next to the text.</strong> These are part of the web page. A page that breaks Chrome itself could then make ReadFlag send other text to Google with a voice you chose, up to your monthly limit. It could not get your key. The settings say this as long as a key is stored, and results in the side panel avoid it.</li>
+<li><strong>Who receives it.</strong> Only Google, at <code>texttospeech.googleapis.com</code>, over an encrypted connection and under your own Google Cloud account. Google handles it under your agreement with Google Cloud and may charge your account. The developer of ReadFlag receives neither the text nor the key.</li>
+<li><strong>Your API key.</strong> It is stored on your device, in Chrome's storage for this extension. It is not synced, web pages cannot read it, and ReadFlag sends it to Google only. ReadFlag does not encrypt it, so someone who can use your computer account could find it.</li>
+<li><strong>What else is stored on your device.</strong> The list of voices Google offers, how many characters were sent in each month, and your monthly limit. The audio Google sends back is kept in memory, so that listening again does not cost you again. It is gone when you turn the feature off or close Chrome.</li>
+<li><strong>Turning it off.</strong> "Turn off" in the settings stops all requests and gives up the access to Google's address. "Remove key" also deletes the key.</li>
+</ul>
 <h2>Language packs</h2>
 <p>The first time you use a language, Chrome itself downloads a language pack from Google. That download does not contain your text. Google's privacy policy applies to Chrome.</p>
-
 <h2>Voices</h2>
-<p>ReadFlag never uses voices that are marked as online voices, because they would send your text to a server.</p>
-
+<p>Chrome also offers online voices of its own. ReadFlag never uses them, because they would send your text to a server. The only online voices it can use are the Google Cloud voices above, once you have turned them on and chosen one.</p>
 <h2>Sharing and selling</h2>
-<p>The developer receives no data from ReadFlag, so there is nothing to share or sell.</p>
-
+<p>The developer receives no data from ReadFlag, so there is nothing to share or sell. The only transfer is the one to Google described above, which you turn on yourself.</p>
+<p>ReadFlag's use of data complies with the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
 <h2>Deleting your data</h2>
-<p>Remove ReadFlag from Chrome to delete its settings and its diagnostics.</p>
-
+<p>Remove ReadFlag from Chrome to delete everything it has stored, including an API key. To delete only the key, use "Remove key" in the settings. You can also delete the key itself in the Google Cloud console, which makes every copy of it useless.</p>
 <h2>Changes</h2>
 <p>If ReadFlag ever handles data differently, this page will be updated before the new version is released.</p>
-
 <h2>Contact</h2>
 <p>Use the support contact on ReadFlag's page in the Chrome Web Store.</p>
 </main>
